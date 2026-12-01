@@ -236,7 +236,7 @@ medical_db = {
   "type": "Neurological",
   "description": "Savant syndrome is a rare condition in which a person with developmental disorders demonstrates extraordinary abilities in specific areas such as music, mathematics, or memory.",
   "causes": ["Autism spectrum disorders", "Brain injury", "Neurological differences"],
-  "remedies": ["Supportive education", "Skill-focused therapy", "Behavioral support"]
+  "remedies": ["Supportive education", "Skill-focused therapy"]
 },
 "cotard_syndrome": {
   "type": "Psychiatric ",
