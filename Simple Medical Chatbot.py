@@ -164,7 +164,7 @@ medical_db = {
   "type": "Neurological",
   "description": "Visual snow syndrome is a rare condition where a person constantly sees flickering dots or static across their entire field of vision.",
   "causes": ["Abnormal visual processing in the brain"],
-  "remedies": ["Migraine management", "Symptom monitoring", "Supportive neurological care"]
+  "remedies": ["Symptom monitoring", "Supportive neurological care"]
 },
 "burning_mouth_syndrome": {
   "type": "Neurological ",
