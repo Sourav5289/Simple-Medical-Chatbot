@@ -385,7 +385,7 @@ medical_db = {
   "type": "Neurological (Rare)",
   "description": "Stiff person syndrome is a rare neurological disorder characterized by muscle stiffness and painful spasms.",
   "causes": ["Autoimmune reaction affecting the nervous system"],
-  "remedies": ["Muscle relaxants", "Immunotherapy", "Physical therapy"]
+  "remedies": ["Muscle relaxants", "Physical therapy"]
 },
 "kuru": {
   "type": "Prion (Rare)",
