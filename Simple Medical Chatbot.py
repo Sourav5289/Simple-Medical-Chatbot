@@ -463,7 +463,7 @@ medical_db = {
 "zollinger_syndrome": {
   "description": "Zollinger syndrome is a condition causing excessive stomach acid leading to ulcers.",
   "causes": ["Gastrin-secreting tumors"],
-  "remedies": ["Proton pump inhibitors", "Surgery"]
+  "remedies": ["Proton pump inhibitors"]
 },
 "zoster_peripheral_neuropathy": {
   "description": "Zoster peripheral neuropathy is nerve damage caused by reactivation of the varicella-zoster virus, leading to persistent pain and sensory disturbances even after the rash resolves.",
