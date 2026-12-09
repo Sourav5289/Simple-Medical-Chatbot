@@ -98,7 +98,7 @@ medical_db = {
   "type": "Neurological/Genetic ",
   "description": "Congenital insensitivity to pain is a rare condition in which a person cannot feel physical pain, increasing the risk of unnoticed injuries.",
   "causes": ["Genetic mutations affecting pain-signaling nerves"],
-  "remedies": [ "Regular medical monitoring", "Protective care"]
+  "remedies": [  "Protective care"]
 },
 "truman_show_delusion": {
   "type": "Psychiatric ",
