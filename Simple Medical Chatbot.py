@@ -152,7 +152,7 @@ medical_db = {
   "type": "Neurological ",
   "description": "Sleeping Beauty syndrome, also known as Kleine-Levin syndrome, is a rare disorder characterized by excessive sleep episodes lasting for days or weeks.",
   "causes": ["Unknown neurological dysfunction", "Possible hypothalamic abnormalities"],
-  "remedies": ["Sleep regulation", "Monitoring during episodes"]
+  "remedies": [ "Monitoring during episodes"]
 },
 "locked_in_syndrome": {
   "type": "Neurological ",
