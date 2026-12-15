@@ -15,7 +15,7 @@ medical_db = {
 "tree_man_syndrome": {
   "type": "Genetic/Dermatological",
   "description": "Tree man syndrome is an extremely rare disorder in which wart-like growths resembling tree bark develop on the skin due to a genetic susceptibility to human papillomavirus infection.",
-  "causes": ["Genetic immune system defect", "Human papillomavirus infection"],
+  "causes": [ "Human papillomavirus infection"],
   "remedies": ["Surgical removal of growths",  "Ongoing medical monitoring"]
 },
 "blue_skin_disorder": {
