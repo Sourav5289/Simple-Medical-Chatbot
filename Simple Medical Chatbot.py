@@ -110,7 +110,7 @@ medical_db = {
   "type": "Neurological",
   "description": "Pain asymbolia is a rare neurological condition in which a person feels pain but does not experience the normal emotional distress or urgency associated with it.",
   "causes": ["Brain injury affecting pain-processing regions", "Neurological disorders"],
-  "remedies": ["Safety monitoring", "Neurological care", "Treatment of underlying condition"]
+  "remedies": ["Safety monitoring", "Treatment of underlying condition"]
 },
 "hemolacria": {
   "type": "Ophthalmological ",
