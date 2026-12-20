@@ -140,7 +140,7 @@ medical_db = {
   "type": "Bacterial",
   "description": "Walking pneumonia is a mild form of pneumonia that allows people to continue daily activities despite infection.",
   "causes": ["Mycoplasma pneumoniae bacteria"],
-  "remedies": ["Antibiotics", "Hydration"]
+  "remedies": ["Antibiotics"]
 },
 "phantom_limb_syndrome": {
   "type": "Neurological ",
