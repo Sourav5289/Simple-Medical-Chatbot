@@ -39,7 +39,7 @@ medical_db = {
 "exploding_toes_syndrome": {
   " characterized by sudden episodes of severe burning, stabbing, or electric shock-like pain in the toes.",
   "causes": ["Peripheral nerve dysfunction", "Neuropathy", "Unknown neurological factors"],
-  "remedies": ["Pain management", "Neurological evaluation", "Treatment of underlying nerve disorders"]
+  "remedies": ["Neurological evaluation", "Treatment of underlying nerve disorders"]
 },
 "aquagenic_pruritus": {
   "type": "Dermatological",
