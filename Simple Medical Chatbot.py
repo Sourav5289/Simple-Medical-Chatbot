@@ -62,7 +62,7 @@ medical_db = {
 "foreign_hand_syndrome": {
   "description": "Foreign hand syndrome is a rare condition in which one hand moves involuntarily and seems to act independently.",
   "causes": ["Brain injury", "Stroke", "Brain surgery affecting nerve pathways"],
-  "remedies": ["Behavioral therapy",  "Management of underlying condition"]
+  "remedies": [  "Management of underlying condition"]
 },
 "crigler_najjar_syndrome": {
   "type": "Genetic",
