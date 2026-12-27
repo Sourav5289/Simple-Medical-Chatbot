@@ -51,7 +51,7 @@ medical_db = {
   "type": "Genetic/Dermatological ",
   "description": "Hypertrichosis, sometimes called 'werewolf syndrome,' is a rare condition characterized by excessive hair growth on the face and body.",
   "causes": ["Genetic mutations", "Certain medications", "Underlying medical conditions"],
-  "remedies": ["Hair removal treatment", "Treatment of underlying cause"]
+  "remedies": [ "Treatment of underlying cause"]
 },
 "insensitivity_to_temperature": {
   "type": "Neurological",
